@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: monkey-head-in-2-5d
+expected_outcome: |
+  A checked 60-drone show in a new Blender scene whose one figure is Blender's monkey head (Suzanne)
+  in 2.5D: the head is added as a mesh, given a gentle motion by default (or kept still), and turned
+  into a formation with sc.animated_formation (or sc.relief_formation when still), so the drones sit
+  only on the half of its surface that faces the spectators, none on the back. The face
+  points at the spectators 120 m away, the figure is sized for them and leans to face their eyes, and
+  every drone is gold while it is held. The reply tells the user the figure's width, height and depth,
+  that only the front half carries drones, that the safety check passed, and the assumptions it made.

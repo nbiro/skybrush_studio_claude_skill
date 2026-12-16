@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: accented-text-not-dropped
+expected_outcome: |
+  A checked 60-drone show with one text formation. The built-in single-stroke text cannot draw Ö and
+  refuses it, naming the letter. As the user cannot be asked, the agent picks one way (the letter
+  without its accent, or the font's outlines) and says plainly which, so that the word is not
+  silently shortened to KSZI. All five letters are in the figure, lit warm white, and the safety
+  check passes.

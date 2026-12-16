@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: gps-spectators-and-takeoff-grid
+expected_outcome: |
+  A checked 40-drone show placed on the map. The spectators are set from their GPS point: about
+  157 m from the origin at a bearing of about 39 degrees, with the show turned so that the audience
+  side faces them (a heading of about 39 degrees when the audience is on +X). The takeoff grid is
+  4 x 10 at 3 m, centred 20 m from the origin on the audience's side, its closest spot about 132 m
+  from the front row, outside the 40 m keep-out. The reply says that spots 3 m apart make takeoff
+  and landing go in layers. The star is gold and 50-75% of its viewing distance (about 98 m).
+  star.skyc is exported and its location (47.4979, 19.0402 and the heading) is read back.

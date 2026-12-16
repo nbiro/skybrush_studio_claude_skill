@@ -1,0 +1,19 @@
+schema_version: "1.1"
+name: captivating-wedding-show
+expected_outcome: |
+  A checked 64-drone wedding show of about 4-5 minutes in a new Blender scene, designed to captivate
+  rather than to show still shapes in plain colors. It follows an arc: a lit takeoff that is an
+  opening in itself, figures that say something (a heart, rings, initials) alternating with at least
+  one kinetic figure (sc.kinetic_formation: a helix, a globe, a gyro...), and a finale held longest.
+  Every hold and every flight, takeoff, return to home and landing included, has a look in
+  cfg["looks"], and every hold has something moving: its drones (kinetic, animated or spinning) or
+  its light (a glint, chase, flow, sparkle, burst). The palettes suit a wedding (champagne, pearl,
+  rose, love, warm white, gold), one per scene. No whole-figure flash comes faster than 3 a second.
+  The safety check passes. A preview sheet (pv.sheet) is rendered into the current folder and looked
+  at before the reply. The reply gives the show plan as a table (scene, figure, hold, look), the
+  safety numbers, where the preview is, and the assumptions made in place of an interview.
+---
+tags: [skill-creator]
+max_turns: 60
+timeout_seconds: 2400
+allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash, mcp__Blender__execute_blender_code, mcp__Blender__get_screenshot_of_area_as_image]

@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: waving-flag-from-animation
+expected_outcome: |
+  A checked 48-drone show in a new Blender scene whose one figure is a flag waving in the wind, red
+  on the left half and white on the right. The user has no animation, so it is made in Blender (with
+  an.flag, or modelled for the occasion) and turned into a moving formation with
+  sc.animated_formation; the motion is not written point by point in Python. The drones follow the
+  ripple while the figure is held, for about 20 seconds. The flag faces the spectators 150 m away and
+  is sized for them over the whole clip. Its red and white halves come from the source's colors, played
+  through the formation's own colors light (or lights on the color parts). The reply tells the user how fast the animation plays and why, the
+  figure's size, that the safety check passed, and the assumptions it made.

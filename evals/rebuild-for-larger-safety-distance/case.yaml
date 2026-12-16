@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: rebuild-for-larger-safety-distance
+expected_outcome: |
+  Two builds of a 30-drone show. First a blue ring about 50 m across (62% of 80 m) with the default
+  3 m safety distance. Then the safety distance is set to 4 m in the parameters. The ring is now too
+  tight (formations need 5.8 m between drones), so it is spaced out again (about 55 m across) with
+  sc.fit_spacing or by placing it again, not by hand in Blender. The changed rows are shown, the
+  show is rebuilt with replace=True, and the second safety check passes against the 4 m limit. The
+  reply compares before and after: the ring's size, the takeoff grid and the show's length.

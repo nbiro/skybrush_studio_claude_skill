@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: heart-with-spare-drones
+expected_outcome: |
+  A checked 64-drone show in a new Blender scene with one red heart, and heart.skyc exported.
+  64 drones on a heart outline would be about 90 m wide, 90% of the 100 m viewing distance, so the
+  heart itself is made 50-75 m: for example 44 drones on the outline with 20 unlit spares underneath,
+  or a filled heart. The formation still has exactly one point per drone, the heart leans to face the
+  spectators, and the safety check passes. The reply gives the parameter sheet, the heart's size, the
+  safety numbers, what the exported file contains, and the assumptions made in place of an interview
+  (takeoff grid, safety limits, 30 m keep-out, no GPS location).
