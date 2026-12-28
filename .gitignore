@@ -7,3 +7,6 @@ __pycache__/
 *.blend1
 *.skyc
 *.mp4
+
+# local MindPlan graph
+/mindplan/
